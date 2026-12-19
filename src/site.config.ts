@@ -14,7 +14,7 @@ export const siteConfig: SiteConfig = {
 	// Used as both a meta property (src/components/BaseHead.astro L:31 + L:49) & the generated satori png (src/pages/og-image/[slug].png.ts)
 	author: "Lingyue Ma",
 	// Used as the default description meta property and webmanifest description
-	description: "A personal website built with Astro, showcasing my CV, projects, and notes.",
+	description: "Lingyue Ma — China Studies, Science, Technology and Innovation Policy, and History of Knowledge.",
 	// HTML lang property, found in src/layouts/Base.astro L:18 & astro.config.ts L:48
 	lang: "en-GB",
 	// Meta property, found in src/components/BaseHead.astro L:42
